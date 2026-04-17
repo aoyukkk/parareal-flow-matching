@@ -1,0 +1,14 @@
+solver:
+  T: 1.0
+  N: 8
+  K: 5
+  coarse_method: euler
+  fine_method: heun
+  coarse_substeps: 1
+  fine_substeps: 8
+  tol: 0.0001
+  save_iterates: true
+benchmark:
+  world_sizes: [1, 2, 4, 8]
+  repeats: 3
+  serial_reference_steps: 64

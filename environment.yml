@@ -1,0 +1,20 @@
+name: parareal-gen
+channels:
+	- pytorch
+	- nvidia
+	- conda-forge
+dependencies:
+	- python=3.12
+	- pip
+	- pytorch=2.5
+	- torchvision=0.20
+	- pytorch-cuda=12.1
+	- mpi4py
+	- numpy
+	- scipy
+	- matplotlib
+	- seaborn
+	- pyyaml
+	- pytest
+	- pip:
+			- clean-fid

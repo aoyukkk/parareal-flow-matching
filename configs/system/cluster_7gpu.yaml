@@ -1,0 +1,20 @@
+runtime:
+  project_name: parareal_generative_sampling_7gpu
+  python_bin: /data02/home/klz/conda_envs/machine/bin/python
+  external_data_root: /data02/home/klz/parareal_store
+  storage_root: storage
+  prefer_idle_gpus: true
+  busy_memory_threshold_mb: 2048
+  avoid_gpu_indices: []
+  device_policy: least_used
+mpi:
+  enabled: true
+  launcher: mpirun
+  host_world_sizes: [1, 2, 4, 7]
+  root_rank: 0
+  master_addr: 127.0.0.1
+  master_port: 29521
+fallback:
+  enabled: true
+  mode: multiprocessing
+  max_workers_per_gpu: 1

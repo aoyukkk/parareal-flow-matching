@@ -1,0 +1,5 @@
+solver:
+  method: heun
+  T: 1.0
+  N: 64
+  save_trajectory: true
